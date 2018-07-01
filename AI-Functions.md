@@ -1,6 +1,8 @@
 # Infantry
 
-### `_grp = [POS, SIDE, COUNT, SKILL] call kf_fnc_ai_createGroup;`
+***
+
+## `kf_fnc_ai_createGroup`
 
 ### Arguments
 * Position - in-game coordinates.
@@ -9,17 +11,23 @@
 * Skill - any skill from **KF_AI** behavior class.
 
 ### Returns
-* Group
+* Group - group type.
 
 ### Example
 `_grp = [getMarkerPos "marker", "EAST", 5, "LOW"] call kf_fnc_ai_createGroup;`
 
-### `[GRP, POS, RD] call kf_fnc_ai_infantryAttack;`
+***
+
+## `kf_fnc_ai_infantryAttack`
 
 ### Arguments
 * Group - group type.
 * Position - where units should go to.
 * Radius - random radius of waypoint placement.
+
+
+### Returns
+* Group - group type.
 
 ### Example
 `[_grp, getMarkerPos "marker", 30] call kf_fnc_ai_infantryAttack;`
