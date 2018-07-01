@@ -8,12 +8,12 @@
 * `_grp = [POS, SIDE, RADIUS, COUNT, SKILL, THRESHOLD, STANCES] call kf_fnc_ai_infantryBunker;`
 
 ### Arguments
-* `POS` - in-game coordinates. Example - `getMarkerPos "marker"`.
+* `POS` - in-game coordinates. `getMarkerPos "marker"`.
 * `SIDE` - any side from **KF_AI** units class.
 * `COUNT` - unit count.
 * `SKILL` - any skill from **KF_AI** behavior class.
 * `THRESHOLD` - max units per building.
-* `STANCES` - array of stances for randomization. Example - `["DOWN", "MIDDLE", "UP", "AUTO"]`.
+* `STANCES` - array of stances for randomization. `["DOWN", "MIDDLE", "UP", "AUTO"]`.
 
 ### Returns
 * `_grp` - group type.
