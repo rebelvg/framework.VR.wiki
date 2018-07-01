@@ -1,11 +1,14 @@
 # Infantry
 
 ### Functions
-* `_grp = [POS, SIDE, COUNT, SKILL] call kf_fnc_ai_createGroup;`
-* `[_grp, POS, RADIUS] call kf_fnc_ai_infantryAttack;`
-* `[_grp, POS, RADIUS] call kf_fnc_ai_infantryDefend;`
-* `[_grp, POS, RADIUS, WP_COUNT] call kf_fnc_ai_infantryPatrol;`
-* `_grp = [POS, SIDE, RADIUS, COUNT, SKILL, THRESHOLD, STANCES] call kf_fnc_ai_infantryBunker;`
+```sqf
+_grp = [POS, SIDE, COUNT, SKILL] call kf_fnc_ai_createGroup;
+[_grp, POS, RADIUS] call kf_fnc_ai_infantryAttack;
+[_grp, POS, RADIUS] call kf_fnc_ai_infantryDefend;
+[_grp, POS, RADIUS, WP_COUNT] call kf_fnc_ai_infantryPatrol;
+
+_grp = [POS, SIDE, RADIUS, COUNT, SKILL, THRESHOLD, STANCES] call kf_fnc_ai_infantryBunker;
+```
 
 ### Arguments
 * `POS` - in-game coordinates. `getMarkerPos "marker"`.
@@ -25,9 +28,11 @@
 # Vehicles
 
 ## Functions
-* `_veh = [POS, "EAST", SKILL] call kf_fnc_ai_createWheeledVehicleGroup;`
-* `_veh = [POS, "EAST", SKILL] call kf_fnc_ai_createArmoredVehicleGroup;`
-* `[_veh, POS, RADIUS] call kf_fnc_ai_vehicleAttack;`
+```sqf
+_veh = [POS, "EAST", SKILL] call kf_fnc_ai_createWheeledVehicleGroup;
+_veh = [POS, "EAST", SKILL] call kf_fnc_ai_createArmoredVehicleGroup;
+[_veh, POS, RADIUS] call kf_fnc_ai_vehicleAttack;
+```
 
 ### Returns
 * `_veh` - object type.
@@ -37,15 +42,19 @@
 # Air Vehicles
 
 ## Functions
-* `_veh = [POS, "EAST", SKILL, FLY_HEIGHT] call kf_fnc_ai_createAirVehicleGroup;`
-* `[_veh, POS, RADIUS, WP_COUNT] call kf_fnc_ai_airPatrol;`
+```sqf
+_veh = [POS, "EAST", SKILL, FLY_HEIGHT] call kf_fnc_ai_createAirVehicleGroup;
+[_veh, POS, RADIUS, WP_COUNT] call kf_fnc_ai_airPatrol;
+```
 
 ***
 
 # Mortars
 
 ## Functions
-* `[POS, COUNT, INTERVAL, RADIUS, AMMO, HEIGHT] call kf_fnc_ai_mortarAttack;`
+```sqf
+[POS, COUNT, INTERVAL, RADIUS, AMMO, HEIGHT] call kf_fnc_ai_mortarAttack;
+```
 
 ### Arguments
 * `AMMO` - ammo class. `"Sh_82mm_AMOS"`.
