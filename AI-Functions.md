@@ -16,7 +16,7 @@ _grp = [POS, SIDE, RADIUS, COUNT, SKILL, THRESHOLD, STANCES] call kf_fnc_ai_infa
 * `COUNT` - unit count.
 * `SKILL` - any skill from **KF_AI** behavior class.
 * `RADIUS` - random radius of waypoint placement.
-* `WP_COUNT` - number of waypoint to place.
+* `WP_COUNT` - number of waypoints to place.
 * `THRESHOLD` - max units per building.
 * `STANCES` - array of stances for randomization. `["AUTO", "DOWN", "MIDDLE", "UP"]`.
 
