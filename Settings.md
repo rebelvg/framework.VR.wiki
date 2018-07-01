@@ -1,6 +1,17 @@
 ## Loadouts
 https://github.com/rebelvg/framework.VR/tree/master/mission/loadouts
 
+### Structure
+```sqf
+classesArray = ["class1", "class2", "class3"];
+fashionArray = ["uniform", "vest", "headgear", "backpack", "goggles"];
+weaponArray1 = ["rifle1", [["mag1", number], ["mag2", number]], ["device1", "device2"]];
+weaponArray2 = ["rifle2", [["mag1", number], ["mag2", number]], ["device1", "device2"]];
+handgunArray1 = ["handgun", [["mag", number]], ["device"]];
+weaponsArray = [weaponArray1, handgunArray1];
+eqpArray = [classesArray, [fashionArray, weaponsArray]];
+```
+
 ## Settings File
 https://github.com/rebelvg/framework.VR/blob/master/mission/fn_settings.sqf
 
