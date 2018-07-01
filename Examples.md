@@ -162,7 +162,7 @@ _action = ["mission_itemAction", "Mission Action", "", {
 
 ## Boxes
 ```sqf
-//0 = [this] execVM "mission\boxes\box_01.sqf";
+//0 = [this] execVM "mission\scripts\box_01.sqf";
 
 params ["_box"];
 
