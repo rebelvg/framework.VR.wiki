@@ -13,7 +13,7 @@
 * `COUNT` - unit count.
 * `SKILL` - any skill from **KF_AI** behavior class.
 * `THRESHOLD` - max units per building.
-* `STANCES` - array of stances for randomization. `["DOWN", "MIDDLE", "UP", "AUTO"]`.
+* `STANCES` - array of stances for randomization. `["AUTO", "DOWN", "MIDDLE", "UP"]`.
 
 ### Returns
 * `_grp` - group type.
