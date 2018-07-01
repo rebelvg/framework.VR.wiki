@@ -1,6 +1,6 @@
 # Infantry
 
-## `_grp = [POS, SIDE, COUNT, SKILL] call kf_fnc_ai_createGroup;`
+### `_grp = [POS, SIDE, COUNT, SKILL] call kf_fnc_ai_createGroup;`
 
 ### Arguments
 * Position - in-game coordinates.
@@ -14,7 +14,7 @@
 ### Example
 `_grp = [getMarkerPos "marker", "EAST", 5, "LOW"] call kf_fnc_ai_createGroup;`
 
-## `[GRP, POS, RD] call kf_fnc_ai_infantryAttack;`
+### `[GRP, POS, RD] call kf_fnc_ai_infantryAttack;`
 
 ### Arguments
 * Group - group type.
