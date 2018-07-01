@@ -1,4 +1,4 @@
-## Settings `mission\fn_settings.sqf`
+### Settings File
 https://github.com/rebelvg/framework.VR/blob/master/mission/fn_settings.sqf
 
 ### KLPQ Framework
