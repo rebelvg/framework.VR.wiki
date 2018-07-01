@@ -1,6 +1,5 @@
-https://community.bistudio.com/wiki/Arma_3_Tasks_Overhaul
-
 ## Tasks
+https://community.bistudio.com/wiki/Arma_3_Tasks_Overhaul
 
 > Creates task, waits until object is 50m from the marker, completes task.
 Object can be anything, unit, vehicle, box.
