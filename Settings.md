@@ -1,4 +1,7 @@
-### Settings File
+## Loadouts
+https://github.com/rebelvg/framework.VR/tree/master/mission/loadouts
+
+## Settings File
 https://github.com/rebelvg/framework.VR/blob/master/mission/fn_settings.sqf
 
 ### KLPQ Framework
