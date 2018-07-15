@@ -12,5 +12,5 @@ Sides - **WEST**, **EAST**, **RESISTANCE**, **CIVILIAN**.
 - `0 = [this] call mf_fnc_addMusicRadio;` - adds music radio to an object.
 
 ### Spectator Revive
-- `[getMarkerPos "base_marker"] spawn murshun_spectator_reviveAllPlayers_fnc;`
+- `[POS] spawn murshun_spectator_reviveAllPlayers_fnc;`
 - `[] spawn murshun_spectator_reviveAllPlayers_fnc;`
