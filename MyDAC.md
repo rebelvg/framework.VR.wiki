@@ -44,5 +44,5 @@
 ### Arguments
 * Trigger.
 * Start activated.
-* Array of numbers of available respawns.
+* Array of numbers of available respawns [INF, WHL, TRC, AIR, NVL].
 * Array of connected zones.
