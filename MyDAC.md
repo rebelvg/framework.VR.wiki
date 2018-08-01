@@ -1,3 +1,11 @@
+# Triggers
+
+### Settings
+* Assign a variable for the trigger.
+* Set size and shape of the trigger in the editor.
+
+***
+
 # Zones
 
 ### Functions
@@ -27,7 +35,7 @@
 
 ### Arguments
 * Number of groups.
-* Number of units per group.
+* Number of units per group (for vehicles specifies number of units in cargo positions, crew positions are always filled).
 * Waypoints per group.
 
 ***
