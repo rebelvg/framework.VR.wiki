@@ -2,7 +2,7 @@
 
 ### Settings
 * Assign a variable for the trigger.
-* Set size and shape of the trigger in the editor.
+* Set size and shape of the trigger in the editor (used as zone boundaries).
 
 ***
 
