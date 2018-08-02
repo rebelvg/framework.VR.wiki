@@ -33,14 +33,14 @@
 [z1, [3, 0, 10]] call klpq_myDac_fnc_zoneAddNvl;
 ```
 
-### Notes
-* Wheeled use only roads.
-* Naval use only water surface (obviously).
-
 ### Arguments
 * Number of groups.
 * Number of units per group (for vehicles specifies number of units in cargo positions, crew positions are always filled).
 * Waypoints per group.
+
+### Notes
+* Wheeled use only roads.
+* Naval use only water surface (obviously).
 
 ***
 
