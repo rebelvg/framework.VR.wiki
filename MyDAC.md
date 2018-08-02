@@ -1,3 +1,6 @@
+# Notes
+* KF_AI.hpp changes are applied only after you return to the editor and then star the mission again.
+
 # Triggers
 
 ### Settings
