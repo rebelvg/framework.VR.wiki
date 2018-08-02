@@ -30,6 +30,7 @@
 
 ### Functions
 ```sqf
+[z1, [3, 5, 10], [false]] call klpq_myDac_fnc_zoneAddInf;
 [z1, [3, 0, 10]] call klpq_myDac_fnc_zoneAddWhl;
 [z1, [3, 0, 10]] call klpq_myDac_fnc_zoneAddTrc;
 [z1, [3, 0, 10]] call klpq_myDac_fnc_zoneAddAir;
@@ -40,6 +41,7 @@
 * Number of groups.
 * Number of units per group (for vehicles specifies number of units in cargo positions, crew positions are always filled).
 * Waypoints per group.
+* Start empty (optional, populate the zone using connected camps).
 
 ### Notes
 * Wheeled use only roads.
@@ -52,6 +54,8 @@
 ### Functions
 ```sqf
 [c1, [true], [10, 10, 10, 10, 10], [z1]] call klpq_myDac_fnc_createCamp;
+[c1, [true, 150, 20], [10, 10, 10, 10, 10], [z1]] call klpq_myDac_fnc_createCamp;
+
 [c1] call klpq_myDac_fnc_disableCamp;
 [c1] call klpq_myDac_fnc_enableCamp;
 ```
@@ -59,5 +63,7 @@
 ### Arguments
 * Trigger.
 * Start activated.
+* Camp radius (if players are closer to the camp than this distance the camp will stop spawning units).
+* Respawn timeout.
 * Array of numbers of available respawns [INF, WHL, TRC, AIR, NVL].
 * Array of connected zones.
