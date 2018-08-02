@@ -48,7 +48,7 @@
 
 ### Functions
 ```sqf
-[c1, [true], [10, 10, 10, 10, 10], [z1, z2, z3, z4, z5]] call klpq_myDac_fnc_createCamp;
+[c1, [true], [10, 10, 10, 10, 10], [z1]] call klpq_myDac_fnc_createCamp;
 [c1] call klpq_myDac_fnc_disableCamp;
 [c1] call klpq_myDac_fnc_enableCamp;
 ```
