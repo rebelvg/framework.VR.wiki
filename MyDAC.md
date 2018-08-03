@@ -63,7 +63,7 @@
 ### Arguments
 * Trigger.
 * Start activated.
-* Camp radius (if players are closer to the camp than this distance the camp will stop spawning units).
-* Respawn timeout.
+* Optional, Camp radius (if players are closer to the camp than this distance the camp will stop spawning units).
+* Optional, Respawn timeout.
 * Array of numbers of available respawns [INF, WHL, TRC, AIR, NVL].
 * Array of connected zones.
