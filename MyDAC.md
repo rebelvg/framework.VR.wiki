@@ -39,6 +39,7 @@
 ```
 
 ### Arguments
+* Trigger.
 * Number of groups.
 * Number of units per group (for vehicles specifies number of units in cargo positions, crew positions are always filled).
 * Waypoints per group.
