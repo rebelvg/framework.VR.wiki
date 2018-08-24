@@ -55,6 +55,7 @@
 ```sqf
 [c1, [true], [10, 10, 10, 10, 10], [z1]] call klpq_myDac_fnc_createCamp;
 [c1, [true, 150, 20], [10, 10, 10, 10, 10], [z1]] call klpq_myDac_fnc_createCamp;
+
 [c1, 10] call klpq_myDac_fnc_campAddInf;
 [c1, 10] call klpq_myDac_fnc_campAddWhl;
 [c1, 10] call klpq_myDac_fnc_campAddTrc;
