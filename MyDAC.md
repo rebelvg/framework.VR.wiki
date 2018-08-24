@@ -43,7 +43,7 @@
 * Number of groups.
 * Number of units per group (for vehicles specifies number of units in cargo positions, crew positions are always filled).
 * Waypoints per group.
-* Start empty (optional, populate the zone using connected camps).
+* Optional, Start empty (populate the zone using connected camps).
 
 ### Notes
 * Wheeled use only roads.
@@ -56,7 +56,7 @@
 ### Functions
 ```sqf
 [c1, [true], [10, 10, 10, 10, 10], [z1]] call klpq_myDac_fnc_createCamp;
-[c1, [true, 150, 20], [10, 10, 10, 10, 10], [z1]] call klpq_myDac_fnc_createCamp;
+[c1, [true, 150?, 20?], [10, 10, 10, 10, 10], [z1]] call klpq_myDac_fnc_createCamp;
 
 [c1, 10] call klpq_myDac_fnc_campAddInf;
 [c1, 10] call klpq_myDac_fnc_campAddWhl;
