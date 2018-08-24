@@ -30,7 +30,8 @@
 
 ### Functions
 ```sqf
-[z1, [3, 5, 10], [false]] call klpq_myDac_fnc_zoneAddInf;
+[z1, [3, 5, 10]] call klpq_myDac_fnc_zoneAddInf;
+[z1, [3, 5, 10], [false?]] call klpq_myDac_fnc_zoneAddInf;
 [z1, [3, 0, 10]] call klpq_myDac_fnc_zoneAddWhl;
 [z1, [3, 0, 10]] call klpq_myDac_fnc_zoneAddTrc;
 [z1, [3, 0, 10]] call klpq_myDac_fnc_zoneAddAir;
