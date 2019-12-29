@@ -29,10 +29,13 @@ _grp = [POS, SIDE, RADIUS, COUNT, SKILL, THRESHOLD, STANCES] call kf_fnc_ai_infa
 
 ## Functions
 ```sqf
-_veh = [POS, "EAST", SKILL] call kf_fnc_ai_createWheeledVehicleGroup;
-_veh = [POS, "EAST", SKILL] call kf_fnc_ai_createArmoredVehicleGroup;
+_veh = [POS, "EAST", SKILL, TURRET_POSITIONS] call kf_fnc_ai_createWheeledVehicleGroup;
+_veh = [POS, "EAST", SKILL, TURRET_POSITIONS] call kf_fnc_ai_createArmoredVehicleGroup;
 [_veh, POS, RADIUS] call kf_fnc_ai_vehicleAttack;
 ```
+
+### Arguments
+* `TURRET_POSITIONS` - how many turret positions to fill (set as a multiplier with values ranging from 0..1).
 
 ### Returns
 * `_veh` - object type.
