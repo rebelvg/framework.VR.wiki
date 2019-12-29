@@ -116,6 +116,8 @@ waitUntil {
 
 > This block will add ace action to the item.
 ```sqf
+_obj = mission_obj;
+
 [_obj, {
   params ["_obj"];
 
