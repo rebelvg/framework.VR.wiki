@@ -116,14 +116,17 @@ waitUntil {
 
 > This block will add ace action to the item.
 ```sqf
-_obj = mission_obj;
+[_obj, {
+  params ["_obj"];
 
-_action = ["mission_itemAction", "Mission Action", "", {
-    params ["_item"];
+  _action = ["mission_itemAction", "Mission Action", "", {
+      params ["_item"];
 
-    deleteVehicle _item;
-}, {true}] call ace_interact_menu_fnc_createAction;
-[_obj, 0, ["ACE_MainActions"], _action] remoteExec ["ace_interact_menu_fnc_addActionToObject", 0, _obj];
+      deleteVehicle _item;
+  }, {true}] call ace_interact_menu_fnc_createAction;
+
+  [_obj, 0, ["ACE_MainActions"], _action] call ace_interact_menu_fnc_addActionToObject
+}] remoteExec ["BIS_fnc_spawn", 0, _obj];
 ```
 
 > This block creates two simultaneous tasks that run at the same time. Simple TVT tasks, eliminate enemy team, west vs east. Reason why this doesn't use allPlayers is because it will auto-complete in the editor/single-player. Also waits for mission to actually start to prevent auto-completion when players are still loading in the lobby.
