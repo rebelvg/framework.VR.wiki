@@ -41,7 +41,7 @@
 ### Arguments
 * Trigger.
 * Number of groups.
-* Number of units per group (for vehicles specifies number of units in cargo positions, crew positions are always filled).
+* Number of units per group (for vehicles specifies number of units in turret and cargo positions, set as a multiplier with values ranging from 0..2, where values 0..1 represent number of positions to fill in turret positions and values 1..2 represent number of positions to fill in cargo positions).
 * Waypoints per group.
 * Optional, Start empty (populate the zone using connected camps).
 
