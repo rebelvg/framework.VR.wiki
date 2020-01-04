@@ -8,7 +8,7 @@
 
 1. **Right around here you can start placing custom objects and bases**.
 
-1. **Generate AI using DAC or any other AI spawner, framework has some functions for AI creation**.
+1. **Generate AI using MyDAC or any other AI spawner, framework has some functions for AI creation**.
 
 1. **Test balance, don't use too many AI, something around 100 units at one moment is enough**.
 
