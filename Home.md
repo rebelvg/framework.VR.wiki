@@ -17,3 +17,7 @@ https://github.com/rebelvg/framework.VR/wiki/Details
 
 ## MyDAC
 https://github.com/rebelvg/framework.VR/wiki/MyDAC
+
+## Optional
+Loadout Editor
+https://armatools.dura.science/arma3loadouts
