@@ -19,5 +19,8 @@ https://github.com/rebelvg/framework.VR/wiki/Details
 https://github.com/rebelvg/framework.VR/wiki/MyDAC
 
 ## Optional
-Loadout Editor
+### Loadout Editor
 https://armatools.dura.science/arma3loadouts
+
+### Additional user scripts
+https://github.com/klpq/klpq_sqf_scripts/
