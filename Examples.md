@@ -1,8 +1,10 @@
 ## Tasks
+
 https://community.bistudio.com/wiki/Arma_3_Tasks_Overhaul
 
 > Creates task, waits until object is 50m from the marker, completes task.
-Object can be anything, unit, vehicle, box.
+> Object can be anything, unit, vehicle, box.
+
 ```sqf
 _obj = mission_unit;
 _marker = "mission_marker";
@@ -18,6 +20,7 @@ waitUntil {
 ```
 
 > Waits until objects are destroyed. Can be anything, units, vehicles, boxes.
+
 ```sqf
 _objs = [mission_obj_01, mission_obj_02, mission_obj_03];
 
@@ -31,6 +34,7 @@ waitUntil {
 ```
 
 > Waits until at least one player on foot is 50m from the marker.
+
 ```sqf
 _marker = "mission_marker";
 _radius = 50;
@@ -45,6 +49,7 @@ waitUntil {
 ```
 
 > Waits until more than 80% of players (not spectators) are 50m from the marker.
+
 ```sqf
 _marker = "mission_marker";
 _radius = 50;
@@ -60,6 +65,7 @@ waitUntil {
 ```
 
 > Waits until no players are 1km from the marker.
+
 ```sqf
 _marker = "mission_marker";
 _radius = 1000;
@@ -74,6 +80,7 @@ waitUntil {
 ```
 
 > This block will spawn a thread that will monitor mission failure if everyone is dead (aka spectating).
+
 ```sqf
 [] spawn {
     waitUntil {
@@ -85,6 +92,7 @@ waitUntil {
 ```
 
 > Waits until there's no east side units in the 500m radius of the marker. Checks if at least one of the players on foot is around too (to prevent auto-completion if using DAC, alive or other dynamic AI system).
+
 ```sqf
 _marker = "mission_marker";
 _radius = 500;
@@ -100,6 +108,7 @@ waitUntil {
 ```
 
 > Waits until there's more players on foot in the 500m radius of the marker than east side units. Task already implies that players should be in the area.
+
 ```sqf
 _marker = "mission_marker";
 _radius = 500;
@@ -115,6 +124,7 @@ waitUntil {
 ```
 
 > This block will add ace action to the item.
+
 ```sqf
 _obj = mission_obj;
 
@@ -156,16 +166,19 @@ _obj = mission_obj;
 ```
 
 > Call mission completed.
+
 ```sqf
 ["KF_Completed", true, true, true] remoteExec ["BIS_fnc_endMission"];
 ```
 
 > Call mission failed.
+
 ```sqf
 ["KF_Failed", false, true, true] remoteExec ["BIS_fnc_endMission"];
 ```
 
 ## Boxes
+
 ```sqf
 //0 = [this] execVM "mission\scripts\box_01.sqf";
 

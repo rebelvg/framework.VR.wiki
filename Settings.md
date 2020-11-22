@@ -1,7 +1,9 @@
 ## Loadouts
+
 https://github.com/rebelvg/framework.VR/tree/master/mission/loadouts
 
 ### Structure
+
 ```sqf
 classesArray = ["class1", "class2", "class3"];
 fashionArray = ["uniform", "vest", "headgear", "backpack", "goggles"];
@@ -13,9 +15,11 @@ eqpArray = [classesArray, [fashionArray, weaponsArray]];
 ```
 
 ## Settings File
+
 https://github.com/rebelvg/framework.VR/blob/master/mission/fn_settings.sqf
 
 ### KLPQ Framework
+
 - `klpq_framework_enable` - bool, enables framework.
 - `mf_customEnemyLoadouts` - bool, custom loadouts for non-playable units.
 - `mf_onlyPilotsCanFly` - bool, forbids taking off by non-pilots.
@@ -24,8 +28,10 @@ https://github.com/rebelvg/framework.VR/blob/master/mission/fn_settings.sqf
 - `mf_addParadropOption` - bool, adds paradrop to friendlies option to the ammo box.
 
 ### KLPQ Menu
+
 - `murshun_spectator_enable` - bool, enables spectator.
 
 ### Mods
+
 - https://github.com/rebelvg/murshun_easywayout
 - https://github.com/rebelvg/klpq_musicRadio
