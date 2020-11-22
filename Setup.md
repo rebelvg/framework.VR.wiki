@@ -23,7 +23,7 @@ private _groupLeaders = get3DENSelected "object" select {_x == leader _x};
 ```sqf
 // fix objects positions, select objects, run script in the console
 
-private _allObjects = [(get3DENSelected "object"), [], {typeOf _x}, "ASCEND"] call BIS_fnc_sortBy;
+private _allObjects = [(get3DENSelected "object"), [], {sizeOf typeOf _x}, "ASCEND"] call BIS_fnc_sortBy;
 
 [0, 10, 0] params ["_xPos", "_yPos", "_zPos"];
 
